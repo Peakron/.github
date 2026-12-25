@@ -36,6 +36,13 @@ You must be 18 or older to create a Peakron account.
 3. [Play it in sync with the video](https://github.com/Peakron/guides/blob/main/play-video-with-script.md).
 4. [Connect a device](https://github.com/Peakron/guides/blob/main/connect-device.md) when you're ready.
 
+## Repositories
+
+| Repository | What's inside |
+|---|---|
+| [guides](https://github.com/Peakron/guides) | User guides and answers to common questions |
+| [brand](https://github.com/Peakron/brand) | Logo, app icon, colors and fonts |
+
 ## Get in touch
 
 [Contact Support](https://peakron.net/support/contact) · [Discord](https://discord.gg/DWWAwHmQFC) · [Telegram](https://t.me/+x-DmEC_QsBM3N2Nl) · [X](https://x.com/peakrons)

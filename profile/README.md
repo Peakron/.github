@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://peakron.net/downloads?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=peakron_desktop&amp;utm_content=org"><b>Download Peakron</b></a> ·
   <a href="https://github.com/Peakron/peakron">Explore the app</a> ·
+  <a href="https://github.com/Peakron/peakron/blob/main/examples.md">Demos</a> ·
   <a href="https://github.com/Peakron/guides">Guides</a> ·
   <a href="https://github.com/Peakron/downloads/releases/latest">Latest release</a> ·
   <a href="https://peakron.net">Website</a>
@@ -38,4 +39,4 @@ Generation requires sign-in, internet access and [credits](https://peakron.net/p
 | [guides](https://github.com/Peakron/guides) | Step-by-step tutorials and [FAQ](https://github.com/Peakron/guides/blob/main/faq.md) |
 | [brand](https://github.com/Peakron/brand) | Press kit, logos and product screenshots |
 
-[Contact Support](https://peakron.net/support/contact) · [Discord](https://discord.gg/DWWAwHmQFC) · [Telegram](https://t.me/+x-DmEC_QsBM3N2Nl) · [X](https://x.com/peakrons)
+[GitHub Discussions](https://github.com/Peakron/peakron/discussions) · [Contact Support](https://peakron.net/support/contact) · [Discord](https://discord.gg/DWWAwHmQFC) · [Telegram](https://t.me/+x-DmEC_QsBM3N2Nl) · [X](https://x.com/peakrons)

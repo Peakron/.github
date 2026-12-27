@@ -17,7 +17,7 @@
 
 <p align="center">Windows · macOS · Linux</p>
 
-[![Peakron Studio showing a dance video, a selected motion curve and speed controls](https://raw.githubusercontent.com/Peakron/guides/main/images/studio.webp)](https://github.com/Peakron/peakron)
+[![Peakron Home with a dance workout, recent videos and scripts, and quick actions for generating, mixing and editing](https://raw.githubusercontent.com/Peakron/.github/main/profile/images/peakron-home-dance.webp)](https://github.com/Peakron/peakron)
 
 Start with a video file or a supported web link. Peakron turns motion into a single stroke track or a 6-axis funscript. Edit timing and range beside the video, then play it back with or without a device.
 

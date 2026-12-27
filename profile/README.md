@@ -1,48 +1,41 @@
 <p align="center">
-  <img src="images/peakron-mark.png" alt="Peakron logo" width="128" height="128">
+  <img src="images/peakron-mark.png" alt="Peakron logo" width="88" height="88">
 </p>
 
 <h1 align="center">Peakron</h1>
 
-<p align="center">Turn standard and VR videos into editable funscripts.</p>
+<p align="center"><strong>AI-powered funscript generator, editor and player for 2D and VR videos</strong></p>
 
 <p align="center">
-  <a href="https://peakron.net"><b>Website</b></a> ·
-  <a href="https://peakron.net/downloads"><b>Download</b></a> ·
-  <a href="https://github.com/Peakron/guides"><b>Guides</b></a> ·
-  <a href="https://peakron.net/support"><b>Support</b></a>
+  <a href="https://peakron.net/downloads?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=peakron_desktop&amp;utm_content=org"><b>Download Peakron</b></a> ·
+  <a href="https://github.com/Peakron/peakron">Explore the app</a> ·
+  <a href="https://github.com/Peakron/guides">Guides</a> ·
+  <a href="https://github.com/Peakron/downloads/releases/latest">Latest release</a> ·
+  <a href="https://peakron.net">Website</a>
 </p>
 
-![Three frames of a dance video turned into an editable motion curve](images/video-to-funscript.webp)
+<p align="center">Windows · macOS · Linux</p>
 
-Peakron is a desktop app for creating, editing and playing funscripts. Start with a video file or a supported website link, generate a script, then adjust it beside the video.
+[![Peakron Studio showing a dance video, a selected motion curve and speed controls](https://raw.githubusercontent.com/Peakron/guides/main/images/studio.webp)](https://github.com/Peakron/peakron)
 
-## What you can do
+Start with a video file or a supported web link. Peakron turns motion into a single stroke track or a 6-axis funscript. Edit timing and range beside the video, then play it back with or without a device.
 
-- **Generate** a single stroke track or six motion axes from standard and VR video.
-- **Edit** timing and range on each axis, compare versions and export a `.funscript` file.
-- **Organize** videos and scripts with folders, collections and tags.
-- **Play** scripts in sync with video, with or without a connected device.
-- **Mix** Library clips by pace, duration and pose, or cut a **Music Video** to a beat.
+## Try Peakron
 
-Peakron works with The Handy, Autoblow Ultra, VacuGlide 2, Lovense, OSR / TCode and OSSM. Other compatible devices can connect through Bluetooth or Buttplug / Intiface. [Check device compatibility](https://peakron.net/devices).
+- **Start with a video.** [Generate a funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md) using Local or Cloud processing. [Compare what gets uploaded](https://github.com/Peakron/guides/blob/main/generate-first-script.md#output-and-processing).
+- **Already have a script?** [Link it to a video](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md), [fix a fast passage](https://peakron.net/tutorials/smooth-script-motion) or [add more axes](https://github.com/Peakron/guides/blob/main/generate-first-script.md#add-axes-to-an-existing-script).
+- **Play in sync.** [Preview the motion](https://github.com/Peakron/guides/blob/main/play-video-with-script.md) and [connect a compatible device](https://github.com/Peakron/guides/blob/main/connect-device.md), including The Handy, Lovense, Keon and OSR / TCode devices.
+- **Reuse your clips.** [Build a Mix](https://peakron.net/tutorials/create-your-first-mix) or [create a music video with a matching script](https://peakron.net/tutorials/create-your-first-music-video).
 
-You must be 18 or older to create a Peakron account.
+Generation requires sign-in, internet access and [credits](https://peakron.net/plans). You must be 18 or older to create an account.
 
-## Start here
+## Peakron on GitHub
 
-1. [Download Peakron](https://peakron.net/downloads).
-2. [Generate your first funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md).
-3. [Play it in sync with the video](https://github.com/Peakron/guides/blob/main/play-video-with-script.md).
-4. [Connect a device](https://github.com/Peakron/guides/blob/main/connect-device.md) when you're ready.
-
-## Repositories
-
-| Repository | What's inside |
-|---|---|
-| [guides](https://github.com/Peakron/guides) | User guides and answers to common questions |
-| [brand](https://github.com/Peakron/brand) | Logo, app icon, colors and fonts |
-
-## Get in touch
+| Repository | What you'll find |
+| --- | --- |
+| [peakron](https://github.com/Peakron/peakron) | Product overview, screenshots and device compatibility |
+| [downloads](https://github.com/Peakron/downloads) | Desktop downloads and [release notes](https://github.com/Peakron/downloads/releases) |
+| [guides](https://github.com/Peakron/guides) | Step-by-step tutorials and [FAQ](https://github.com/Peakron/guides/blob/main/faq.md) |
+| [brand](https://github.com/Peakron/brand) | Press kit, logos and product screenshots |
 
 [Contact Support](https://peakron.net/support/contact) · [Discord](https://discord.gg/DWWAwHmQFC) · [Telegram](https://t.me/+x-DmEC_QsBM3N2Nl) · [X](https://x.com/peakrons)

@@ -21,7 +21,7 @@ A funscript tells a device how far to move and when. Peakron lets you see the mo
 
 - **Start with a video.** [Generate a funscript automatically](https://github.com/Peakron/guides/blob/main/generate-first-script.md) from a file or a supported web link. For [VR videos](https://peakron.net/features/vr), use automatic detection or choose the video type yourself.
 - **Already have a script?** [Link it to your video](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md) and choose **Play with script** to check the timing.
-- **Keep your original stroke.** [Add multi-axis motion](https://peakron.net/features/multi-axis) to just one passage or the whole video. The five additional axes are surge, sway, twist, roll and pitch.
+- **Keep your original stroke.** [Add multi-axis motion](https://peakron.net/features/multi-axis) to just one passage or the whole video. The five additional axes are surge, sway, twist, roll and pitch. [Try the six-axis demo](https://github.com/Peakron/peakron/blob/main/examples.md#try-the-six-axis-demo).
 - **Fine-tune playback.** [Adjust timing, range and speed](https://github.com/Peakron/peakron#fine-tune-a-passage-in-the-funscript-editor), then [sync a compatible device](https://peakron.net/devices) such as The Handy, Keon, Lovense or an OSR device using TCode. Available axes depend on your setup.
 - **Reuse your clips.** [Build a Mix or music video](https://github.com/Peakron/peakron#create-a-mix-or-music-video) with a matching funscript.
 
@@ -37,9 +37,9 @@ Both modes require sign-in, internet access and [credits](https://peakron.net/pl
 
 | Repository | What you'll find |
 | --- | --- |
-| [peakron](https://github.com/Peakron/peakron) | Product overview, screenshots and device compatibility |
+| [peakron](https://github.com/Peakron/peakron) | AI funscript generator, editor and player for 2D and VR videos |
 | [downloads](https://github.com/Peakron/downloads) | [Latest installers](https://github.com/Peakron/downloads/releases/latest), checksums and [release notes](https://github.com/Peakron/downloads/releases) |
-| [guides](https://github.com/Peakron/guides) | Step-by-step tutorials and [FAQ](https://github.com/Peakron/guides/blob/main/faq.md) |
+| [guides](https://github.com/Peakron/guides) | Video-to-funscript tutorials, device setup and [FAQ](https://github.com/Peakron/guides/blob/main/faq.md) |
 | [brand](https://github.com/Peakron/brand) | Press kit, logos and product screenshots |
 
 [GitHub Discussions](https://github.com/Peakron/peakron/discussions) · [Contact Support](https://peakron.net/support/contact) · [Discord](https://discord.gg/DWWAwHmQFC) · [Telegram](https://t.me/+x-DmEC_QsBM3N2Nl) · [X](https://x.com/peakrons)

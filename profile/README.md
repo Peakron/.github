@@ -1,8 +1,8 @@
 [![Peakron](images/peakron-banner.webp)](https://peakron.net/)
 
 <p align="center">
-  <strong>Funscript generator, editor and player for 2D and VR videos</strong><br>
-  Open your own script or generate one from video. Edit single-axis or 6-axis motion and play it in sync.
+  <strong>Automatic Funscript Generator, Editor &amp; Player</strong><br>
+  Automatically generate funscripts from 2D and VR videos. Edit single-axis or 6-axis motion and sync playback with compatible devices.
 </p>
 
 <p align="center">
@@ -19,8 +19,8 @@
 
 A funscript tells a device how far to move and when. Peakron lets you see the motion curve alongside your video, edit it and preview the result before connecting a device.
 
+- **Start with a video.** [Generate a funscript automatically](https://github.com/Peakron/guides/blob/main/generate-first-script.md) from a file or a supported web link. For [VR videos](https://peakron.net/features/vr), use automatic detection or choose the video type yourself.
 - **Already have a script?** [Link it to your video](https://github.com/Peakron/guides/blob/main/match-manage-scripts.md) and choose **Play with script** to check the timing.
-- **Start with a video.** [Generate a funscript](https://github.com/Peakron/guides/blob/main/generate-first-script.md) from a file or a supported web link. For [VR videos](https://peakron.net/features/vr), use automatic detection or choose the video type yourself.
 - **Keep your original stroke.** [Add multi-axis motion](https://peakron.net/features/multi-axis) to just one passage or the whole video. The five additional axes are surge, sway, twist, roll and pitch.
 - **Fine-tune playback.** [Adjust timing, range and speed](https://github.com/Peakron/peakron#fine-tune-a-passage-in-the-funscript-editor), then [sync a compatible device](https://peakron.net/devices) such as The Handy, Keon, Lovense or an OSR device using TCode. Available axes depend on your setup.
 - **Reuse your clips.** [Build a Mix or music video](https://github.com/Peakron/peakron#create-a-mix-or-music-video) with a matching funscript.

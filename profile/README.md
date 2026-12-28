@@ -1,7 +1,7 @@
 [![Peakron](images/peakron-banner.webp)](https://peakron.net/)
 
 <p align="center">
-  <strong>Automatic Funscript Generator, Editor &amp; Player</strong><br>
+  <strong>AI Funscript Generator, Editor &amp; Player</strong><br>
   Automatically generate funscripts from 2D and VR videos. Edit single-axis or 6-axis motion and sync playback with compatible devices.
 </p>
 
